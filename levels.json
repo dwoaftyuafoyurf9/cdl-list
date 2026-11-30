@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Example Level One",
+    "creator": "CreatorA",
+    "verifier": "CreatorA",
+    "publisher": "CreatorA",
+    "levelId": "123456789",
+    "ldmId": "",
+    "points": 120,
+    "verificationVideo": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "showcaseVideo": ""
+  },
+  {
+    "name": "Example Level Two",
+    "creator": "CreatorB",
+    "verifier": "PlayerX",
+    "publisher": "CreatorB",
+    "levelId": "987654321",
+    "ldmId": "111222333",
+    "points": 95.5,
+    "verificationVideo": "https://youtu.be/dQw4w9WgXcQ",
+    "showcaseVideo": "https://youtu.be/dQw4w9WgXcQ"
+  }
+]

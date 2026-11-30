@@ -1,0 +1,5 @@
+[
+  { "level": "Example Level One", "player": "PlayerX", "percent": 100, "video": "https://www.youtube.com/watch?v=dQw4w9WgXcQ" },
+  { "level": "Example Level One", "player": "PlayerY", "percent": 100, "video": "https://youtu.be/dQw4w9WgXcQ" },
+  { "level": "Example Level Two", "player": "PlayerY", "percent": 100, "video": "https://youtu.be/dQw4w9WgXcQ" }
+]
